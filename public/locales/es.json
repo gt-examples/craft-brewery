@@ -1,1 +1,621 @@
-{}
+{
+  "0af0150e918c7384": "Copperline Brewing Co.",
+  "0d89f8cdbb3847a7": [
+    {
+      "c": "Menú",
+      "i": 1,
+      "t": "Link"
+    },
+    {
+      "c": "Eventos",
+      "i": 2,
+      "t": "Link"
+    },
+    {
+      "c": "Tour de la Cervecería",
+      "i": 3,
+      "t": "Link"
+    }
+  ],
+  "0f3a060f525ac2a7": [
+    {
+      "c": "Menú de Cervezas",
+      "i": 1,
+      "t": "h1"
+    },
+    {
+      "c": {
+        "d": {
+          "b": {
+            "many": {
+              "c": [
+                {
+                  "i": 5,
+                  "k": "_gt_n_5",
+                  "v": "n"
+                },
+                " cervezas disponibles actualmente en grifo"
+              ],
+              "i": 4,
+              "t": "C4"
+            },
+            "other": {
+              "c": [
+                {
+                  "i": 5,
+                  "k": "_gt_n_5",
+                  "v": "n"
+                },
+                " cervezas disponibles actualmente en grifo"
+              ],
+              "i": 4,
+              "t": "C4"
+            },
+            "plural": {
+              "c": [
+                {
+                  "i": 5,
+                  "k": "_gt_n_5",
+                  "v": "n"
+                },
+                " cervezas disponibles actualmente en grifo"
+              ],
+              "i": 4,
+              "t": "C4"
+            },
+            "singular": {
+              "c": [
+                {
+                  "i": 5,
+                  "k": "_gt_n_5",
+                  "v": "n"
+                },
+                " cerveza en grifo actualmente"
+              ],
+              "i": 4,
+              "t": "C4"
+            }
+          },
+          "t": "p"
+        },
+        "i": 3,
+        "t": "Plural"
+      },
+      "i": 2,
+      "t": "p"
+    }
+  ],
+  "1459425371e6b3fc": {
+    "c": "Pinta",
+    "i": 1,
+    "t": "div"
+  },
+  "1e91a4aae2086eb2": "Perfil de Sabor",
+  "20844fed0e0ae11b": {
+    "c": "Esta es una aplicación de ejemplo creada con General Translation para demostrar la internacionalización. No es una cervecería ni un servicio real.",
+    "i": 1,
+    "t": "p"
+  },
+  "2876185d3c0a5e33": {
+    "d": {
+      "b": {
+        "flight": {
+          "c": "Vuelo",
+          "i": 2,
+          "t": "C2"
+        },
+        "half": {
+          "c": "Half Pint",
+          "i": 2,
+          "t": "C2"
+        },
+        "pint": {
+          "c": "Pint",
+          "i": 2,
+          "t": "C2"
+        }
+      },
+      "t": "b"
+    },
+    "i": 1,
+    "t": "Branch"
+  },
+  "35c41ce3c4be3e39": "Todos los estilos",
+  "36d1352c8871fb59": {
+    "c": "Precios",
+    "i": 1,
+    "t": "h3"
+  },
+  "4b6951c143c9dc9d": "El proceso de elaboración",
+  "5682d628d050fc98": [
+    {
+      "c": "Tour por la Cervecería",
+      "i": 1,
+      "t": "h1"
+    },
+    {
+      "c": "Pasa detrás de la barra y adéntrate en el corazón de nuestra operación. Descubre dónde comienza cada pinta y qué hace únicos a nuestros cervezas.",
+      "i": 2,
+      "t": "p"
+    }
+  ],
+  "67d2eddd5707942d": "Preguntas frecuentes",
+  "6d99e70427e72270": [
+    {
+      "c": "SRM",
+      "i": 1,
+      "t": "div"
+    },
+    {
+      "c": {
+        "i": 3,
+        "k": "_gt_n_3",
+        "v": "n"
+      },
+      "i": 2,
+      "t": "div"
+    }
+  ],
+  "70f4b91e164937b4": {
+    "c": "Vuelo",
+    "i": 1,
+    "t": "div"
+  },
+  "7193842474a87372": [
+    {
+      "c": [
+        "Elaborada con Propósito,",
+        {
+          "i": 2,
+          "t": "br"
+        },
+        "Servida con Orgullo"
+      ],
+      "i": 1,
+      "t": "h1"
+    },
+    {
+      "c": "Cervezas de pequeña producción elaboradas con los mejores ingredientes. Visita nuestra sala de catas para descubrir qué ocurre cuando la tradición se encuentra con la creatividad.",
+      "i": 3,
+      "t": "p"
+    }
+  ],
+  "7db93e5114e40010": "Una cervecería artesanal con sala de degustación que ofrece cervezas artesanales, visitas guiadas a la fábrica y eventos comunitarios.",
+  "7eaf37d05f9888f7": "The Brewery",
+  "81c396339f36d1d3": "Copperline Brewing Co. | Traducción general",
+  "845f3601e1c1ba12": "← Volver al menú",
+  "84a0786e9490a88e": [
+    {
+      "c": "IBU",
+      "i": 1,
+      "t": "div"
+    },
+    {
+      "c": {
+        "i": 3,
+        "k": "_gt_n_3",
+        "v": "n"
+      },
+      "i": 2,
+      "t": "div"
+    }
+  ],
+  "a449b2443914458c": {
+    "d": {
+      "b": {
+        "IPA": {
+          "c": "IPA",
+          "i": 2,
+          "t": "C2"
+        },
+        "Lager": {
+          "c": "Lager",
+          "i": 2,
+          "t": "C2"
+        },
+        "Porter": {
+          "c": "Porter",
+          "i": 2,
+          "t": "C2"
+        },
+        "Sour": {
+          "c": "Agrio",
+          "i": 2,
+          "t": "C2"
+        },
+        "Stout": {
+          "c": "Stout",
+          "i": 2,
+          "t": "C2"
+        },
+        "Wheat": {
+          "c": "Trigo",
+          "i": 2,
+          "t": "C2"
+        }
+      },
+      "t": "b"
+    },
+    "i": 1,
+    "t": "Branch"
+  },
+  "ab18e4fc8b8997a1": [
+    {
+      "c": "Nuestra Historia",
+      "i": 1,
+      "t": "h2"
+    },
+    {
+      "c": [
+        {
+          "c": "Copperline Brewing Co. nació en un garaje en 2018, cuando dos amigos con una obsesión compartida por la buena cerveza decidieron dejar de hablar de abrir una cervecería y simplemente hacerlo. Lo que comenzó con tandas de cinco galones y botellas etiquetadas a mano se ha convertido en una sala de cocción de diez barriles y un salón de degustación que se siente como en casa.",
+          "i": 3,
+          "t": "p"
+        },
+        {
+          "c": "Creemos en elaborar con intención. Cada receta se desarrolla a lo largo de semanas de tandas de prueba, sesiones de cata y retroalimentación honesta. Obtenemos nuestro grano de malterías regionales, nuestro lúpulo de granjas familiares y nuestra levadura de cultivos propios cuidadosamente mantenidos. Sin atajos, sin concesiones.",
+          "i": 4,
+          "t": "p"
+        },
+        {
+          "c": "El salón de degustación es el corazón de lo que hacemos. Es donde los habituales se convierten en amigos, donde debutan las nuevas cervezas y donde la línea entre el cervecero y el bebedor desaparece. Acerca un taburete, pide una selección y quédate un rato. Esta también es tu cervecería.",
+          "i": 5,
+          "t": "p"
+        }
+      ],
+      "i": 2,
+      "t": "div"
+    }
+  ],
+  "b2f43e13474a1295": [
+    {
+      "c": "ABV",
+      "i": 1,
+      "t": "div"
+    },
+    {
+      "c": {
+        "i": 3,
+        "k": "_gt_n_3",
+        "v": "n"
+      },
+      "i": 2,
+      "t": "div"
+    }
+  ],
+  "c52eca2a58097b8c": [
+    {
+      "c": "Eventos",
+      "i": 1,
+      "t": "h1"
+    },
+    {
+      "c": "Noches de trivia, música en vivo, lanzamientos de cerveza y recorridos por la cervecería. En Copperline siempre hay algo pasando.",
+      "i": 2,
+      "t": "p"
+    }
+  ],
+  "c6047ca5fedee4d7": {
+    "c": [
+      "ABV ",
+      {
+        "c": {
+          "i": 3,
+          "k": "_gt_n_3",
+          "v": "n"
+        },
+        "i": 2,
+        "t": "span"
+      }
+    ],
+    "i": 1,
+    "t": "span"
+  },
+  "cc69dde2326ea5c7": {
+    "c": [
+      {
+        "c": [
+          {
+            "c": "Copperline Brewing Co.",
+            "i": 3,
+            "t": "h3"
+          },
+          {
+            "c": "Cervezas artesanales elaboradas con pasión en pequeños lotes. Visita nuestra sala de degustación y vive la experiencia artesanal.",
+            "i": 4,
+            "t": "p"
+          }
+        ],
+        "i": 2,
+        "t": "div"
+      },
+      {
+        "c": [
+          {
+            "c": "Horario de la Sala de Degustación",
+            "i": 6,
+            "t": "h3"
+          },
+          {
+            "c": [
+              {
+                "c": "Lunes - Jueves: 3:00 PM - 10:00 PM",
+                "i": 8,
+                "t": "p"
+              },
+              {
+                "c": "Viernes: 2:00 PM - 11:00 PM",
+                "i": 9,
+                "t": "p"
+              },
+              {
+                "c": "Sábado: 12:00 PM - 11:00 PM",
+                "i": 10,
+                "t": "p"
+              },
+              {
+                "c": "Domingo: 12:00 PM - 8:00 PM",
+                "i": 11,
+                "t": "p"
+              }
+            ],
+            "i": 7,
+            "t": "div"
+          }
+        ],
+        "i": 5,
+        "t": "div"
+      },
+      {
+        "c": [
+          {
+            "c": "Recursos",
+            "i": 13,
+            "t": "h3"
+          },
+          {
+            "c": [
+              {
+                "c": {
+                  "c": "Brewers Association",
+                  "i": 16,
+                  "t": "a"
+                },
+                "i": 15,
+                "t": "p"
+              },
+              {
+                "c": {
+                  "c": "CraftBeer.com",
+                  "i": 18,
+                  "t": "a"
+                },
+                "i": 17,
+                "t": "p"
+              },
+              {
+                "c": {
+                  "c": "BJCP Style Guidelines",
+                  "i": 20,
+                  "t": "a"
+                },
+                "i": 19,
+                "t": "p"
+              },
+              {
+                "c": {
+                  "c": "Beer Style Guide",
+                  "i": 22,
+                  "t": "a"
+                },
+                "i": 21,
+                "t": "p"
+              }
+            ],
+            "i": 14,
+            "t": "div"
+          }
+        ],
+        "i": 12,
+        "t": "div"
+      }
+    ],
+    "i": 1,
+    "t": "div"
+  },
+  "cfc06ca2a62c5e94": "Hacer un recorrido",
+  "e4137844a9d6e3e5": {
+    "c": {
+      "d": {
+        "b": {
+          "many": {
+            "c": [
+              {
+                "i": 4,
+                "k": "_gt_n_4",
+                "v": "n"
+              },
+              " próximos eventos"
+            ],
+            "i": 3,
+            "t": "C3"
+          },
+          "other": {
+            "c": [
+              {
+                "i": 4,
+                "k": "_gt_n_4",
+                "v": "n"
+              },
+              " próximos eventos"
+            ],
+            "i": 3,
+            "t": "C3"
+          },
+          "plural": {
+            "c": [
+              {
+                "i": 4,
+                "k": "_gt_n_4",
+                "v": "n"
+              },
+              " próximos eventos"
+            ],
+            "i": 3,
+            "t": "C3"
+          },
+          "singular": {
+            "c": [
+              {
+                "i": 4,
+                "k": "_gt_n_4",
+                "v": "n"
+              },
+              " evento próximo"
+            ],
+            "i": 3,
+            "t": "C3"
+          },
+          "zero": {
+            "c": "No hay eventos este mes",
+            "i": 3,
+            "t": "C3"
+          }
+        },
+        "t": "p"
+      },
+      "i": 2,
+      "t": "Plural"
+    },
+    "i": 1,
+    "t": "p"
+  },
+  "e7299b85ba9a6415": "Disponible ahora",
+  "e77cdce361f25abc": [
+    {
+      "c": [
+        {
+          "c": "ABV",
+          "i": 2,
+          "t": "span"
+        },
+        " ",
+        {
+          "c": {
+            "i": 4,
+            "k": "_gt_n_4",
+            "v": "n"
+          },
+          "i": 3,
+          "t": "span"
+        }
+      ],
+      "i": 1,
+      "t": "div"
+    },
+    {
+      "c": [
+        {
+          "c": "IBU",
+          "i": 6,
+          "t": "span"
+        },
+        " ",
+        {
+          "c": {
+            "i": 8,
+            "k": "_gt_n_8",
+            "v": "n"
+          },
+          "i": 7,
+          "t": "span"
+        }
+      ],
+      "i": 5,
+      "t": "div"
+    }
+  ],
+  "f1915a6d20e18972": [
+    {
+      "c": "Horario del Taproom",
+      "i": 1,
+      "t": "h2"
+    },
+    {
+      "c": [
+        {
+          "c": [
+            {
+              "c": "Lunes - Jueves",
+              "i": 4,
+              "t": "div"
+            },
+            {
+              "c": "3:00 PM - 10:00 PM",
+              "i": 5,
+              "t": "div"
+            }
+          ],
+          "i": 3,
+          "t": "div"
+        },
+        {
+          "c": [
+            {
+              "c": "Viernes",
+              "i": 7,
+              "t": "div"
+            },
+            {
+              "c": "2:00 PM - 11:00 PM",
+              "i": 8,
+              "t": "div"
+            }
+          ],
+          "i": 6,
+          "t": "div"
+        },
+        {
+          "c": [
+            {
+              "c": "Sábado",
+              "i": 10,
+              "t": "div"
+            },
+            {
+              "c": "12:00 PM - 11:00 PM",
+              "i": 11,
+              "t": "div"
+            }
+          ],
+          "i": 9,
+          "t": "div"
+        },
+        {
+          "c": [
+            {
+              "c": "Domingo",
+              "i": 13,
+              "t": "div"
+            },
+            {
+              "c": "12:00 PM - 8:00 PM",
+              "i": 14,
+              "t": "div"
+            }
+          ],
+          "i": 12,
+          "t": "div"
+        }
+      ],
+      "i": 2,
+      "t": "div"
+    }
+  ],
+  "fab745c791bc1bca": "Ver el menú",
+  "fbc9ad4c180de130": {
+    "c": "Half Pint",
+    "i": 1,
+    "t": "div"
+  }
+}

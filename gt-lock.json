@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "entries": {
+    "brc_f7gn4it1uyfywqk8z1dbfu87": {
+      "879f3a5f954ee8b75bf1e91f4ea9916b41c933e5beba7eb6362647a637c9c66d": {
+        "b69c5058fec3423e8f1593f7a70d234f39d0a8cd5c1184f12cc34b0df89b9942": {
+          "es": {
+            "updatedAt": "2026-02-21T05:14:02.314Z",
+            "postProcessHash": "ac926df07e2e9e1c8f726891af8fe27d532a48a00d639b67167d88d53cfcc3b3"
+          },
+          "fr": {
+            "updatedAt": "2026-02-21T05:14:02.315Z",
+            "postProcessHash": "6374ac1ae3cf174742810e972b3bbc2ec8670d4e5794a7dba6964d6cc41525ed"
+          },
+          "ja": {
+            "updatedAt": "2026-02-21T05:14:02.315Z",
+            "postProcessHash": "a532a099dbdaf434a11e5f612ad02f5e6c855d4ca99c5deae119a282415b93a9"
+          },
+          "zh": {
+            "updatedAt": "2026-02-21T05:14:02.316Z",
+            "postProcessHash": "38737f832681061f1234f413747f187ee5a05059e5725d969507f6ec6f6cfeac"
+          }
+        }
+      }
+    }
+  }
+}

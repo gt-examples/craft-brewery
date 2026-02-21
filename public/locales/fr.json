@@ -1,1 +1,621 @@
-{}
+{
+  "0af0150e918c7384": "Copperline Brewing Co.",
+  "0d89f8cdbb3847a7": [
+    {
+      "c": "Menu",
+      "i": 1,
+      "t": "Link"
+    },
+    {
+      "c": "Événements",
+      "i": 2,
+      "t": "Link"
+    },
+    {
+      "c": "Visite de la brasserie",
+      "i": 3,
+      "t": "Link"
+    }
+  ],
+  "0f3a060f525ac2a7": [
+    {
+      "c": "Menu des bières",
+      "i": 1,
+      "t": "h1"
+    },
+    {
+      "c": {
+        "d": {
+          "b": {
+            "many": {
+              "c": [
+                {
+                  "i": 5,
+                  "k": "_gt_n_5",
+                  "v": "n"
+                },
+                " bières actuellement à la pression"
+              ],
+              "i": 4,
+              "t": "C4"
+            },
+            "other": {
+              "c": [
+                {
+                  "i": 5,
+                  "k": "_gt_n_5",
+                  "v": "n"
+                },
+                " bières actuellement à la pression"
+              ],
+              "i": 4,
+              "t": "C4"
+            },
+            "plural": {
+              "c": [
+                {
+                  "i": 5,
+                  "k": "_gt_n_5",
+                  "v": "n"
+                },
+                " bières actuellement à la pression"
+              ],
+              "i": 4,
+              "t": "C4"
+            },
+            "singular": {
+              "c": [
+                {
+                  "i": 5,
+                  "k": "_gt_n_5",
+                  "v": "n"
+                },
+                " bière actuellement à la pression"
+              ],
+              "i": 4,
+              "t": "C4"
+            }
+          },
+          "t": "p"
+        },
+        "i": 3,
+        "t": "Plural"
+      },
+      "i": 2,
+      "t": "p"
+    }
+  ],
+  "1459425371e6b3fc": {
+    "c": "Pinte",
+    "i": 1,
+    "t": "div"
+  },
+  "1e91a4aae2086eb2": "Profil de saveur",
+  "20844fed0e0ae11b": {
+    "c": "Ceci est un exemple d'application développée avec General Translation pour illustrer l'internationalisation. Il ne s'agit pas d'une vraie brasserie ni d'un vrai service.",
+    "i": 1,
+    "t": "p"
+  },
+  "2876185d3c0a5e33": {
+    "d": {
+      "b": {
+        "flight": {
+          "c": "Vol",
+          "i": 2,
+          "t": "C2"
+        },
+        "half": {
+          "c": "Half Pint",
+          "i": 2,
+          "t": "C2"
+        },
+        "pint": {
+          "c": "Pinte",
+          "i": 2,
+          "t": "C2"
+        }
+      },
+      "t": "b"
+    },
+    "i": 1,
+    "t": "Branch"
+  },
+  "35c41ce3c4be3e39": "Tous les styles",
+  "36d1352c8871fb59": {
+    "c": "Tarification",
+    "i": 1,
+    "t": "h3"
+  },
+  "4b6951c143c9dc9d": "Le processus de brassage",
+  "5682d628d050fc98": [
+    {
+      "c": "Visite de la brasserie",
+      "i": 1,
+      "t": "h1"
+    },
+    {
+      "c": "Passez derrière le bar et au cœur de notre activité. Découvrez où chaque pinte prend vie et ce qui rend nos bières uniques.",
+      "i": 2,
+      "t": "p"
+    }
+  ],
+  "67d2eddd5707942d": "Foire aux questions",
+  "6d99e70427e72270": [
+    {
+      "c": "SRM",
+      "i": 1,
+      "t": "div"
+    },
+    {
+      "c": {
+        "i": 3,
+        "k": "_gt_n_3",
+        "v": "n"
+      },
+      "i": 2,
+      "t": "div"
+    }
+  ],
+  "70f4b91e164937b4": {
+    "c": "Vol",
+    "i": 1,
+    "t": "div"
+  },
+  "7193842474a87372": [
+    {
+      "c": [
+        "Brassée avec soin,",
+        {
+          "i": 2,
+          "t": "br"
+        },
+        "Servie avec fierté"
+      ],
+      "i": 1,
+      "t": "h1"
+    },
+    {
+      "c": "Des bières artisanales brassées à partir des meilleurs ingrédients. Visitez notre salle de dégustation pour découvrir ce qui naît de la rencontre entre tradition et créativité.",
+      "i": 3,
+      "t": "p"
+    }
+  ],
+  "7db93e5114e40010": "Une microbrasserie avec salle de dégustation, proposant des bières brassées sur place, des visites de la brasserie et des événements communautaires.",
+  "7eaf37d05f9888f7": "The Brewery",
+  "81c396339f36d1d3": "Copperline Brewing Co. | Traduction générale",
+  "845f3601e1c1ba12": "← Retour au menu",
+  "84a0786e9490a88e": [
+    {
+      "c": "IBU",
+      "i": 1,
+      "t": "div"
+    },
+    {
+      "c": {
+        "i": 3,
+        "k": "_gt_n_3",
+        "v": "n"
+      },
+      "i": 2,
+      "t": "div"
+    }
+  ],
+  "a449b2443914458c": {
+    "d": {
+      "b": {
+        "IPA": {
+          "c": "IPA",
+          "i": 2,
+          "t": "C2"
+        },
+        "Lager": {
+          "c": "Lager",
+          "i": 2,
+          "t": "C2"
+        },
+        "Porter": {
+          "c": "Porter",
+          "i": 2,
+          "t": "C2"
+        },
+        "Sour": {
+          "c": "Aigre",
+          "i": 2,
+          "t": "C2"
+        },
+        "Stout": {
+          "c": "Stout",
+          "i": 2,
+          "t": "C2"
+        },
+        "Wheat": {
+          "c": "Blé",
+          "i": 2,
+          "t": "C2"
+        }
+      },
+      "t": "b"
+    },
+    "i": 1,
+    "t": "Branch"
+  },
+  "ab18e4fc8b8997a1": [
+    {
+      "c": "Notre histoire",
+      "i": 1,
+      "t": "h2"
+    },
+    {
+      "c": [
+        {
+          "c": "Copperline Brewing Co. est née dans un garage en 2018, quand deux amis partageant la même passion pour la bonne bière ont décidé de cesser de parler d'ouvrir une brasserie et de le faire vraiment. Ce qui a commencé par des brassins de vingt litres et des bouteilles étiquetées à la main est devenu une brasserie de dix barils et un bar qui donne l'impression d'être chez soi.",
+          "i": 3,
+          "t": "p"
+        },
+        {
+          "c": "Nous croyons en un brassage réfléchi. Chaque recette est élaborée au fil de semaines de brassins d'essai, de séances de dégustation et de retours francs. Nous nous approvisionnons en malt auprès de malteurs régionaux, en houblon auprès d'exploitations familiales, et nos levures proviennent de cultures maison soigneusement entretenues. Pas de raccourcis, pas de compromis.",
+          "i": 4,
+          "t": "p"
+        },
+        {
+          "c": "Le bar est au cœur de ce que nous faisons. C'est là que les habitués deviennent des amis, que les nouvelles bières font leurs débuts, et que la frontière entre brasseur et amateur de bière s'efface. Installez-vous sur un tabouret, commandez une dégustation et restez un moment. Cette brasserie est aussi la vôtre.",
+          "i": 5,
+          "t": "p"
+        }
+      ],
+      "i": 2,
+      "t": "div"
+    }
+  ],
+  "b2f43e13474a1295": [
+    {
+      "c": "ABV",
+      "i": 1,
+      "t": "div"
+    },
+    {
+      "c": {
+        "i": 3,
+        "k": "_gt_n_3",
+        "v": "n"
+      },
+      "i": 2,
+      "t": "div"
+    }
+  ],
+  "c52eca2a58097b8c": [
+    {
+      "c": "Événements",
+      "i": 1,
+      "t": "h1"
+    },
+    {
+      "c": "Soirées quiz, musique live, nouvelles bières et visites de la brasserie. Il se passe toujours quelque chose chez Copperline.",
+      "i": 2,
+      "t": "p"
+    }
+  ],
+  "c6047ca5fedee4d7": {
+    "c": [
+      "ABV ",
+      {
+        "c": {
+          "i": 3,
+          "k": "_gt_n_3",
+          "v": "n"
+        },
+        "i": 2,
+        "t": "span"
+      }
+    ],
+    "i": 1,
+    "t": "span"
+  },
+  "cc69dde2326ea5c7": {
+    "c": [
+      {
+        "c": [
+          {
+            "c": "Copperline Brewing Co.",
+            "i": 3,
+            "t": "h3"
+          },
+          {
+            "c": "Des bières artisanales brassées avec passion en petites séries. Visitez notre salle de dégustation et vivez l'expérience du brassage artisanal.",
+            "i": 4,
+            "t": "p"
+          }
+        ],
+        "i": 2,
+        "t": "div"
+      },
+      {
+        "c": [
+          {
+            "c": "Horaires de la salle de dégustation",
+            "i": 6,
+            "t": "h3"
+          },
+          {
+            "c": [
+              {
+                "c": "Lundi - Jeudi : 15 h 00 - 22 h 00",
+                "i": 8,
+                "t": "p"
+              },
+              {
+                "c": "Vendredi : 14 h 00 - 23 h 00",
+                "i": 9,
+                "t": "p"
+              },
+              {
+                "c": "Samedi : 12 h 00 - 23 h 00",
+                "i": 10,
+                "t": "p"
+              },
+              {
+                "c": "Dimanche : 12 h 00 - 20 h 00",
+                "i": 11,
+                "t": "p"
+              }
+            ],
+            "i": 7,
+            "t": "div"
+          }
+        ],
+        "i": 5,
+        "t": "div"
+      },
+      {
+        "c": [
+          {
+            "c": "Ressources",
+            "i": 13,
+            "t": "h3"
+          },
+          {
+            "c": [
+              {
+                "c": {
+                  "c": "Brewers Association",
+                  "i": 16,
+                  "t": "a"
+                },
+                "i": 15,
+                "t": "p"
+              },
+              {
+                "c": {
+                  "c": "CraftBeer.com",
+                  "i": 18,
+                  "t": "a"
+                },
+                "i": 17,
+                "t": "p"
+              },
+              {
+                "c": {
+                  "c": "BJCP Style Guidelines",
+                  "i": 20,
+                  "t": "a"
+                },
+                "i": 19,
+                "t": "p"
+              },
+              {
+                "c": {
+                  "c": "Beer Style Guide",
+                  "i": 22,
+                  "t": "a"
+                },
+                "i": 21,
+                "t": "p"
+              }
+            ],
+            "i": 14,
+            "t": "div"
+          }
+        ],
+        "i": 12,
+        "t": "div"
+      }
+    ],
+    "i": 1,
+    "t": "div"
+  },
+  "cfc06ca2a62c5e94": "Faire une visite guidée",
+  "e4137844a9d6e3e5": {
+    "c": {
+      "d": {
+        "b": {
+          "many": {
+            "c": [
+              {
+                "i": 4,
+                "k": "_gt_n_4",
+                "v": "n"
+              },
+              " événements à venir"
+            ],
+            "i": 3,
+            "t": "C3"
+          },
+          "other": {
+            "c": [
+              {
+                "i": 4,
+                "k": "_gt_n_4",
+                "v": "n"
+              },
+              " événements à venir"
+            ],
+            "i": 3,
+            "t": "C3"
+          },
+          "plural": {
+            "c": [
+              {
+                "i": 4,
+                "k": "_gt_n_4",
+                "v": "n"
+              },
+              " événements à venir"
+            ],
+            "i": 3,
+            "t": "C3"
+          },
+          "singular": {
+            "c": [
+              {
+                "i": 4,
+                "k": "_gt_n_4",
+                "v": "n"
+              },
+              " événement à venir"
+            ],
+            "i": 3,
+            "t": "C3"
+          },
+          "zero": {
+            "c": "Aucun événement ce mois-ci",
+            "i": 3,
+            "t": "C3"
+          }
+        },
+        "t": "p"
+      },
+      "i": 2,
+      "t": "Plural"
+    },
+    "i": 1,
+    "t": "p"
+  },
+  "e7299b85ba9a6415": "Actuellement disponible",
+  "e77cdce361f25abc": [
+    {
+      "c": [
+        {
+          "c": "ABV",
+          "i": 2,
+          "t": "span"
+        },
+        " ",
+        {
+          "c": {
+            "i": 4,
+            "k": "_gt_n_4",
+            "v": "n"
+          },
+          "i": 3,
+          "t": "span"
+        }
+      ],
+      "i": 1,
+      "t": "div"
+    },
+    {
+      "c": [
+        {
+          "c": "IBU",
+          "i": 6,
+          "t": "span"
+        },
+        " ",
+        {
+          "c": {
+            "i": 8,
+            "k": "_gt_n_8",
+            "v": "n"
+          },
+          "i": 7,
+          "t": "span"
+        }
+      ],
+      "i": 5,
+      "t": "div"
+    }
+  ],
+  "f1915a6d20e18972": [
+    {
+      "c": "Horaires du bar",
+      "i": 1,
+      "t": "h2"
+    },
+    {
+      "c": [
+        {
+          "c": [
+            {
+              "c": "Lundi - Jeudi",
+              "i": 4,
+              "t": "div"
+            },
+            {
+              "c": "15 h 00 - 22 h 00",
+              "i": 5,
+              "t": "div"
+            }
+          ],
+          "i": 3,
+          "t": "div"
+        },
+        {
+          "c": [
+            {
+              "c": "Vendredi",
+              "i": 7,
+              "t": "div"
+            },
+            {
+              "c": "14 h 00 - 23 h 00",
+              "i": 8,
+              "t": "div"
+            }
+          ],
+          "i": 6,
+          "t": "div"
+        },
+        {
+          "c": [
+            {
+              "c": "Samedi",
+              "i": 10,
+              "t": "div"
+            },
+            {
+              "c": "12 h 00 - 23 h 00",
+              "i": 11,
+              "t": "div"
+            }
+          ],
+          "i": 9,
+          "t": "div"
+        },
+        {
+          "c": [
+            {
+              "c": "Dimanche",
+              "i": 13,
+              "t": "div"
+            },
+            {
+              "c": "12 h 00 - 20 h 00",
+              "i": 14,
+              "t": "div"
+            }
+          ],
+          "i": 12,
+          "t": "div"
+        }
+      ],
+      "i": 2,
+      "t": "div"
+    }
+  ],
+  "fab745c791bc1bca": "Voir le menu",
+  "fbc9ad4c180de130": {
+    "c": "Half Pint",
+    "i": 1,
+    "t": "div"
+  }
+}

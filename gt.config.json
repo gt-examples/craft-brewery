@@ -1,10 +1,17 @@
 {
   "projectId": "prj_ahu5jvur4ovl4lka2xz9fezs",
   "defaultLocale": "en",
-  "locales": ["en", "es", "fr", "ja", "zh"],
+  "locales": [
+    "en",
+    "es",
+    "fr",
+    "ja",
+    "zh"
+  ],
   "files": {
     "gt": {
       "output": "public/locales/[locale].json"
     }
-  }
+  },
+  "_versionId": "b69c5058fec3423e8f1593f7a70d234f39d0a8cd5c1184f12cc34b0df89b9942"
 }
